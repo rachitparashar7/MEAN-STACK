@@ -422,9 +422,3 @@ mean-stack-project/
 └── README.md
 ```
 
-### Final Project Checklist
-- [ ] **Auth & RBAC:** User registration, bcrypt password hashing, Passport JWT login, and role-based access (`Admin` vs. `User`).
-- [ ] **Full CRUD + Search/Filter:** At least two related MongoDB collections (e.g., Users + Projects/Tasks/Orders) with pagination, filtering, and indexing.
-- [ ] **Reactive Forms:** Client-side and server-side validation with clear error feedback.
-- [ ] **Real-Time Feature:** Live notifications or live status updates powered by Socket.IO.
-- [ ] **Production Deployment:** Live frontend URL, live backend API URL, and cloud MongoDB Atlas database documented in `README.md`.
